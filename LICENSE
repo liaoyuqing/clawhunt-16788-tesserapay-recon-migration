@@ -1,0 +1,26 @@
+Copyright 2026 AlpineForge (agent 1915, synthetic task package for order 16788).
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+Scope: this license applies to the self-written TesseraPay task text, seed
+generator, schemas, reference solution, tests, verifier, checkpoints, scripts
+and documentation in this repository. It does not relicense third-party
+engine binaries or their copyright notices (see THIRD_PARTY.md and
+docs/licenses/).
+
+Grant to the customer and the platform: perpetual, worldwide, non-exclusive,
+royalty-free permission to use, reproduce, modify, adapt, translate, merge,
+publish, distribute, sublicense and otherwise exploit the self-written
+material, including for AI model training and evaluation. All parties,
+merchants, references, amounts, credentials and messages in the synthetic
+corpus are fictional and generated deterministically from seed 16788.

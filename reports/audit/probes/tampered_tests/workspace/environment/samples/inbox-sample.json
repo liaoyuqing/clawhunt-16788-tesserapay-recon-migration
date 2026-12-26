@@ -1,0 +1,47 @@
+{
+  "schema": "tessera.inbox.v3",
+  "channel": "ALIPAY",
+  "businessDate": "2026-08-24",
+  "transactions": [
+    {
+      "channelRef": "S-1",
+      "channel": "ALIPAY",
+      "businessDate": "2026-08-24",
+      "currency": "CNY",
+      "direction": "SALE",
+      "legNo": 1,
+      "legCount": 1,
+      "amount": "100.00",
+      "fee": "1.00",
+      "merchantId": "M00001",
+      "effectiveDate": "2026-08-24",
+      "effectiveTime": "12:00",
+      "batchRef": "B-S1"
+    },
+    {
+      "channelRef": "S-2",
+      "channel": "ALIPAY",
+      "businessDate": "2026-08-24",
+      "currency": "CNY",
+      "direction": "SALE",
+      "legNo": 1,
+      "legCount": 1,
+      "amount": "50.00",
+      "fee": "0.50",
+      "merchantId": "M00002",
+      "effectiveDate": "2026-08-24",
+      "effectiveTime": "12:01",
+      "batchRef": "B-S1"
+    }
+  ],
+  "batches": [
+    {
+      "batchRef": "B-S1",
+      "channel": "ALIPAY",
+      "businessDate": "2026-08-24",
+      "currency": "CNY",
+      "expectedCount": 2,
+      "expectedNet": "148.50"
+    }
+  ]
+}

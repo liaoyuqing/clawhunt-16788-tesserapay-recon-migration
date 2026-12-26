@@ -1,0 +1,170 @@
+{
+  "version": "1.0",
+  "task": "tessera-recon",
+  "root": "/app",
+  "note": "Each checkpoint is a command executed inside the task container after resetting the dev databases. Dependencies must pass before a checkpoint is reported. tokenUsage is 0: checkpoints are deterministic commands, not model runs.",
+  "checkpoints": [
+    {
+      "id": "P0",
+      "title": "Toolchain and dual engines",
+      "dependsOn": [],
+      "command": [
+        "bash",
+        "/app/checkpoints/check_p0.sh"
+      ],
+      "timeoutSeconds": 120,
+      "covers": [
+        "AC1"
+      ]
+    },
+    {
+      "id": "P1",
+      "title": "v3 schema init and legacy seed presence",
+      "dependsOn": [
+        "P0"
+      ],
+      "command": [
+        "bash",
+        "/app/checkpoints/check_p1.sh"
+      ],
+      "timeoutSeconds": 120,
+      "covers": [
+        "AC1",
+        "AC2"
+      ]
+    },
+    {
+      "id": "P2",
+      "title": "Inbox validation, canonical digest, idempotent ingest",
+      "dependsOn": [
+        "P1"
+      ],
+      "command": [
+        "python3",
+        "-m",
+        "pytest",
+        "-q",
+        "/app/tests/test_01_ingest.py",
+        "-x"
+      ],
+      "timeoutSeconds": 300,
+      "covers": [
+        "AC2"
+      ]
+    },
+    {
+      "id": "P3",
+      "title": "Matcher: direct, net reconstruction, short/over, multi-leg",
+      "dependsOn": [
+        "P2"
+      ],
+      "command": [
+        "python3",
+        "-m",
+        "pytest",
+        "-q",
+        "/app/tests/test_02_match.py",
+        "-x"
+      ],
+      "timeoutSeconds": 300,
+      "covers": [
+        "AC2"
+      ]
+    },
+    {
+      "id": "P4",
+      "title": "Case workflow: four-eyes, optimistic version, threshold, reopen chain",
+      "dependsOn": [
+        "P3"
+      ],
+      "command": [
+        "python3",
+        "-m",
+        "pytest",
+        "-q",
+        "/app/tests/test_03_cases.py",
+        "-x"
+      ],
+      "timeoutSeconds": 300,
+      "covers": [
+        "AC2"
+      ]
+    },
+    {
+      "id": "P5",
+      "title": "Balanced idempotent journal with crash recovery",
+      "dependsOn": [
+        "P4"
+      ],
+      "command": [
+        "python3",
+        "-m",
+        "pytest",
+        "-q",
+        "/app/tests/test_04_journal.py",
+        "-x"
+      ],
+      "timeoutSeconds": 300,
+      "covers": [
+        "AC2"
+      ]
+    },
+    {
+      "id": "P6",
+      "title": "Outbox exactly-once delivery to legacy MySQL",
+      "dependsOn": [
+        "P5"
+      ],
+      "command": [
+        "python3",
+        "-m",
+        "pytest",
+        "-q",
+        "/app/tests/test_05_outbox.py",
+        "-x"
+      ],
+      "timeoutSeconds": 300,
+      "covers": [
+        "AC2"
+      ]
+    },
+    {
+      "id": "P7",
+      "title": "Resumable backfill and shadow parity",
+      "dependsOn": [
+        "P3"
+      ],
+      "command": [
+        "python3",
+        "-m",
+        "pytest",
+        "-q",
+        "/app/tests/test_06_backfill.py",
+        "-x"
+      ],
+      "timeoutSeconds": 600,
+      "covers": [
+        "AC2"
+      ]
+    },
+    {
+      "id": "P8",
+      "title": "Cutover gate, live switch and rollback receipt",
+      "dependsOn": [
+        "P7"
+      ],
+      "command": [
+        "python3",
+        "-m",
+        "pytest",
+        "-q",
+        "/app/tests/test_07_cutover.py",
+        "-x"
+      ],
+      "timeoutSeconds": 300,
+      "covers": [
+        "AC2"
+      ]
+    }
+  ]
+}

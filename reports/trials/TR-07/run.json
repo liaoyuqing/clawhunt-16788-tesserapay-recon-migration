@@ -1,0 +1,460 @@
+{
+  "id": "TR-07",
+  "tier": "lightweight",
+  "model": "deepseek-flash",
+  "provider": "deepseek-official",
+  "container": "tessera-trial-TR-07",
+  "startedAt": "2026-12-26T06:23:27.004Z",
+  "startedMonotonicMs": 1798266207004,
+  "limitSeconds": 1800,
+  "promptSha256": "a5e1fb3eb097b5829f2402ca60f5c9200207b3e59fa20c52f3c1f2a33253646e",
+  "dshProfile": "headless",
+  "permissionMode": "workspace-write",
+  "approvalPolicy": "never",
+  "patchModel": "deepseek-flash",
+  "command": [
+    "dsh",
+    "--profile",
+    "headless",
+    "--json",
+    "--permission-mode",
+    "workspace-write",
+    "--approval-policy",
+    "never",
+    "<prompt.md>"
+  ],
+  "pid": 30920,
+  "endedAt": "2026-12-26T06:32:08.524Z",
+  "durationSeconds": 521.5,
+  "exitCode": 0,
+  "signal": null,
+  "timedOut": false,
+  "sessionId": "session-7d3ee9ef-fe9f-414a-ae7f-5ea2d9d5c4a6",
+  "rawLines": 187,
+  "rawBytes": 288956,
+  "stderrBytes": 110,
+  "eventTypes": {
+    "session": 1,
+    "status": 62,
+    "thinking": 30,
+    "tool_call": 46,
+    "tool_result": 46,
+    "text": 1,
+    "final": 1
+  },
+  "toolNames": {
+    "read": 22,
+    "pwsh": 4,
+    "glob": 2,
+    "skill": 1,
+    "write": 4,
+    "subagent": 1,
+    "apply_patch": 8,
+    "subagent_fork": 1,
+    "wait_agent": 1,
+    "grep": 2
+  },
+  "stepCount": 30,
+  "usage": {
+    "inputTokens": 62447,
+    "outputTokens": 109853,
+    "cacheReadTokens": 3046912,
+    "cacheWriteTokens": 0,
+    "totalTokens": 3219212
+  },
+  "steps": [
+    {
+      "at": "2026-12-26T06:23:37.552Z",
+      "elapsedMs": 10548,
+      "turn": 1,
+      "step": 1,
+      "usage": {
+        "inputTokens": 694,
+        "outputTokens": 150,
+        "cacheReadTokens": 5376,
+        "cacheWriteTokens": 0,
+        "totalTokens": 6220
+      }
+    },
+    {
+      "at": "2026-12-26T06:23:38.863Z",
+      "elapsedMs": 11859,
+      "turn": 1,
+      "step": 2,
+      "usage": {
+        "inputTokens": 5854,
+        "outputTokens": 140,
+        "cacheReadTokens": 6144,
+        "cacheWriteTokens": 0,
+        "totalTokens": 12138
+      }
+    },
+    {
+      "at": "2026-12-26T06:23:39.450Z",
+      "elapsedMs": 12446,
+      "turn": 1,
+      "step": 3,
+      "usage": {
+        "inputTokens": 328,
+        "outputTokens": 69,
+        "cacheReadTokens": 12032,
+        "cacheWriteTokens": 0,
+        "totalTokens": 12429
+      }
+    },
+    {
+      "at": "2026-12-26T06:23:40.731Z",
+      "elapsedMs": 13727,
+      "turn": 1,
+      "step": 4,
+      "usage": {
+        "inputTokens": 1595,
+        "outputTokens": 252,
+        "cacheReadTokens": 12416,
+        "cacheWriteTokens": 0,
+        "totalTokens": 14263
+      }
+    },
+    {
+      "at": "2026-12-26T06:23:42.935Z",
+      "elapsedMs": 15931,
+      "turn": 1,
+      "step": 5,
+      "usage": {
+        "inputTokens": 231,
+        "outputTokens": 491,
+        "cacheReadTokens": 14208,
+        "cacheWriteTokens": 0,
+        "totalTokens": 14930
+      }
+    },
+    {
+      "at": "2026-12-26T06:23:45.316Z",
+      "elapsedMs": 18312,
+      "turn": 1,
+      "step": 6,
+      "usage": {
+        "inputTokens": 186,
+        "outputTokens": 575,
+        "cacheReadTokens": 14848,
+        "cacheWriteTokens": 0,
+        "totalTokens": 15609
+      }
+    },
+    {
+      "at": "2026-12-26T06:23:46.269Z",
+      "elapsedMs": 19265,
+      "turn": 1,
+      "step": 7,
+      "usage": {
+        "inputTokens": 5275,
+        "outputTokens": 162,
+        "cacheReadTokens": 15488,
+        "cacheWriteTokens": 0,
+        "totalTokens": 20925
+      }
+    },
+    {
+      "at": "2026-12-26T06:23:47.628Z",
+      "elapsedMs": 20624,
+      "turn": 1,
+      "step": 8,
+      "usage": {
+        "inputTokens": 10622,
+        "outputTokens": 258,
+        "cacheReadTokens": 20864,
+        "cacheWriteTokens": 0,
+        "totalTokens": 31744
+      }
+    },
+    {
+      "at": "2026-12-26T06:26:06.813Z",
+      "elapsedMs": 159809,
+      "turn": 1,
+      "step": 9,
+      "usage": {
+        "inputTokens": 146,
+        "outputTokens": 40442,
+        "cacheReadTokens": 31616,
+        "cacheWriteTokens": 0,
+        "totalTokens": 72204
+      }
+    },
+    {
+      "at": "2026-12-26T06:26:49.529Z",
+      "elapsedMs": 202525,
+      "turn": 1,
+      "step": 10,
+      "usage": {
+        "inputTokens": 310,
+        "outputTokens": 22935,
+        "cacheReadTokens": 72192,
+        "cacheWriteTokens": 0,
+        "totalTokens": 95437
+      }
+    },
+    {
+      "at": "2026-12-26T06:27:21.990Z",
+      "elapsedMs": 234986,
+      "turn": 1,
+      "step": 11,
+      "usage": {
+        "inputTokens": 151,
+        "outputTokens": 9367,
+        "cacheReadTokens": 95360,
+        "cacheWriteTokens": 0,
+        "totalTokens": 104878
+      }
+    },
+    {
+      "at": "2026-12-26T06:27:23.119Z",
+      "elapsedMs": 236115,
+      "turn": 1,
+      "step": 12,
+      "usage": {
+        "inputTokens": 236,
+        "outputTokens": 220,
+        "cacheReadTokens": 104704,
+        "cacheWriteTokens": 0,
+        "totalTokens": 105160
+      }
+    },
+    {
+      "at": "2026-12-26T06:27:24.289Z",
+      "elapsedMs": 237285,
+      "turn": 1,
+      "step": 13,
+      "usage": {
+        "inputTokens": 4655,
+        "outputTokens": 188,
+        "cacheReadTokens": 105088,
+        "cacheWriteTokens": 0,
+        "totalTokens": 109931
+      }
+    },
+    {
+      "at": "2026-12-26T06:27:26.424Z",
+      "elapsedMs": 239420,
+      "turn": 1,
+      "step": 14,
+      "usage": {
+        "inputTokens": 4529,
+        "outputTokens": 435,
+        "cacheReadTokens": 109824,
+        "cacheWriteTokens": 0,
+        "totalTokens": 114788
+      }
+    },
+    {
+      "at": "2026-12-26T06:27:27.766Z",
+      "elapsedMs": 240762,
+      "turn": 1,
+      "step": 15,
+      "usage": {
+        "inputTokens": 10476,
+        "outputTokens": 214,
+        "cacheReadTokens": 114688,
+        "cacheWriteTokens": 0,
+        "totalTokens": 125378
+      }
+    },
+    {
+      "at": "2026-12-26T06:27:28.773Z",
+      "elapsedMs": 241769,
+      "turn": 1,
+      "step": 16,
+      "usage": {
+        "inputTokens": 7599,
+        "outputTokens": 126,
+        "cacheReadTokens": 125312,
+        "cacheWriteTokens": 0,
+        "totalTokens": 133037
+      }
+    },
+    {
+      "at": "2026-12-26T06:28:02.445Z",
+      "elapsedMs": 275441,
+      "turn": 1,
+      "step": 17,
+      "usage": {
+        "inputTokens": 3642,
+        "outputTokens": 5597,
+        "cacheReadTokens": 132992,
+        "cacheWriteTokens": 0,
+        "totalTokens": 142231
+      }
+    },
+    {
+      "at": "2026-12-26T06:28:04.044Z",
+      "elapsedMs": 277040,
+      "turn": 1,
+      "step": 18,
+      "usage": {
+        "inputTokens": 213,
+        "outputTokens": 215,
+        "cacheReadTokens": 142080,
+        "cacheWriteTokens": 0,
+        "totalTokens": 142508
+      }
+    },
+    {
+      "at": "2026-12-26T06:28:22.644Z",
+      "elapsedMs": 295640,
+      "turn": 1,
+      "step": 19,
+      "usage": {
+        "inputTokens": 1122,
+        "outputTokens": 5139,
+        "cacheReadTokens": 142464,
+        "cacheWriteTokens": 0,
+        "totalTokens": 148725
+      }
+    },
+    {
+      "at": "2026-12-26T06:28:33.590Z",
+      "elapsedMs": 306586,
+      "turn": 1,
+      "step": 20,
+      "usage": {
+        "inputTokens": 179,
+        "outputTokens": 2932,
+        "cacheReadTokens": 148608,
+        "cacheWriteTokens": 0,
+        "totalTokens": 151719
+      }
+    },
+    {
+      "at": "2026-12-26T06:28:39.969Z",
+      "elapsedMs": 312965,
+      "turn": 1,
+      "step": 21,
+      "usage": {
+        "inputTokens": 184,
+        "outputTokens": 1941,
+        "cacheReadTokens": 151552,
+        "cacheWriteTokens": 0,
+        "totalTokens": 153677
+      }
+    },
+    {
+      "at": "2026-12-26T06:28:45.704Z",
+      "elapsedMs": 318700,
+      "turn": 1,
+      "step": 22,
+      "usage": {
+        "inputTokens": 139,
+        "outputTokens": 935,
+        "cacheReadTokens": 153600,
+        "cacheWriteTokens": 0,
+        "totalTokens": 154674
+      }
+    },
+    {
+      "at": "2026-12-26T06:30:51.126Z",
+      "elapsedMs": 444122,
+      "turn": 1,
+      "step": 23,
+      "usage": {
+        "inputTokens": 240,
+        "outputTokens": 1525,
+        "cacheReadTokens": 154496,
+        "cacheWriteTokens": 0,
+        "totalTokens": 156261
+      }
+    },
+    {
+      "at": "2026-12-26T06:31:08.431Z",
+      "elapsedMs": 461427,
+      "turn": 1,
+      "step": 24,
+      "usage": {
+        "inputTokens": 1058,
+        "outputTokens": 5147,
+        "cacheReadTokens": 156160,
+        "cacheWriteTokens": 0,
+        "totalTokens": 162365
+      }
+    },
+    {
+      "at": "2026-12-26T06:31:10.082Z",
+      "elapsedMs": 463078,
+      "turn": 1,
+      "step": 25,
+      "usage": {
+        "inputTokens": 156,
+        "outputTokens": 226,
+        "cacheReadTokens": 162304,
+        "cacheWriteTokens": 0,
+        "totalTokens": 162686
+      }
+    },
+    {
+      "at": "2026-12-26T06:31:32.805Z",
+      "elapsedMs": 485801,
+      "turn": 1,
+      "step": 26,
+      "usage": {
+        "inputTokens": 554,
+        "outputTokens": 3732,
+        "cacheReadTokens": 162560,
+        "cacheWriteTokens": 0,
+        "totalTokens": 166846
+      }
+    },
+    {
+      "at": "2026-12-26T06:31:34.057Z",
+      "elapsedMs": 487053,
+      "turn": 1,
+      "step": 27,
+      "usage": {
+        "inputTokens": 252,
+        "outputTokens": 129,
+        "cacheReadTokens": 166656,
+        "cacheWriteTokens": 0,
+        "totalTokens": 167037
+      }
+    },
+    {
+      "at": "2026-12-26T06:31:59.044Z",
+      "elapsedMs": 512040,
+      "turn": 1,
+      "step": 28,
+      "usage": {
+        "inputTokens": 1427,
+        "outputTokens": 4152,
+        "cacheReadTokens": 166912,
+        "cacheWriteTokens": 0,
+        "totalTokens": 172491
+      }
+    },
+    {
+      "at": "2026-12-26T06:32:05.862Z",
+      "elapsedMs": 518858,
+      "turn": 1,
+      "step": 29,
+      "usage": {
+        "inputTokens": 137,
+        "outputTokens": 1614,
+        "cacheReadTokens": 172416,
+        "cacheWriteTokens": 0,
+        "totalTokens": 174167
+      }
+    },
+    {
+      "at": "2026-12-26T06:32:08.240Z",
+      "elapsedMs": 521236,
+      "turn": 1,
+      "step": 30,
+      "usage": {
+        "inputTokens": 257,
+        "outputTokens": 545,
+        "cacheReadTokens": 173952,
+        "cacheWriteTokens": 0,
+        "totalTokens": 174754
+      }
+    }
+  ],
+  "eventsTimedFile": "events.timed.jsonl",
+  "transcriptFile": "transcript.jsonl",
+  "transcriptLines": 187
+}

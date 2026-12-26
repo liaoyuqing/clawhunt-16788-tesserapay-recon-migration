@@ -1,0 +1,161 @@
+{
+  "kind": "PHASES",
+  "verdict": "PASS",
+  "total": 9,
+  "passed": 9,
+  "depsOk": true,
+  "generatedAt": "2026-12-26T07:19:53.545235+00:00",
+  "checkpoints": [
+    {
+      "id": "P0",
+      "title": "Toolchain and dual engines",
+      "dependsOn": [],
+      "command": "bash /app/checkpoints/check_p0.sh",
+      "status": "PASS",
+      "exitCode": 0,
+      "timedOut": false,
+      "startedAt": "2026-12-26T07:18:07.515474+00:00",
+      "finishedAt": "2026-12-26T07:18:08.751709+00:00",
+      "durationSeconds": 1.236,
+      "waitBeforeSeconds": 0.0,
+      "tokenUsage": 0,
+      "outputTail": "drivers 2.9.9 (dt dec pq3 ext lo64) 1.0.2 7.4.4\npostgres 16.16(Ubuntu16.16-0ubuntu0.24.04.1)\nmysql 8.0.46-0ubuntu0.24.04.6\nP0 toolchain ok"
+    },
+    {
+      "id": "P1",
+      "title": "v3 schema init and legacy seed presence",
+      "dependsOn": [
+        "P0"
+      ],
+      "command": "bash /app/checkpoints/check_p1.sh",
+      "status": "PASS",
+      "exitCode": 0,
+      "timedOut": false,
+      "startedAt": "2026-12-26T07:18:08.751829+00:00",
+      "finishedAt": "2026-12-26T07:18:09.991969+00:00",
+      "durationSeconds": 1.24,
+      "waitBeforeSeconds": 0.0,
+      "tokenUsage": 0,
+      "outputTail": "v3 tables 17 channels 12 currencies 5\nlegacy v1_txn 29388 v1_batch 26400\nP1 schema and seed ok"
+    },
+    {
+      "id": "P2",
+      "title": "Inbox validation, canonical digest, idempotent ingest",
+      "dependsOn": [
+        "P1"
+      ],
+      "command": "python3 -m pytest -q /app/tests/test_01_ingest.py -x",
+      "status": "PASS",
+      "exitCode": 0,
+      "timedOut": false,
+      "startedAt": "2026-12-26T07:18:09.992056+00:00",
+      "finishedAt": "2026-12-26T07:18:22.920850+00:00",
+      "durationSeconds": 12.929,
+      "waitBeforeSeconds": 0.0,
+      "tokenUsage": 0,
+      "outputTail": "........                                                                 [100%]\n8 passed in 12.18s"
+    },
+    {
+      "id": "P3",
+      "title": "Matcher: direct, net reconstruction, short/over, multi-leg",
+      "dependsOn": [
+        "P2"
+      ],
+      "command": "python3 -m pytest -q /app/tests/test_02_match.py -x",
+      "status": "PASS",
+      "exitCode": 0,
+      "timedOut": false,
+      "startedAt": "2026-12-26T07:18:22.920960+00:00",
+      "finishedAt": "2026-12-26T07:18:37.980191+00:00",
+      "durationSeconds": 15.059,
+      "waitBeforeSeconds": 0.0,
+      "tokenUsage": 0,
+      "outputTail": ".......                                                                  [100%]\n7 passed in 14.10s"
+    },
+    {
+      "id": "P4",
+      "title": "Case workflow: four-eyes, optimistic version, threshold, reopen chain",
+      "dependsOn": [
+        "P3"
+      ],
+      "command": "python3 -m pytest -q /app/tests/test_03_cases.py -x",
+      "status": "PASS",
+      "exitCode": 0,
+      "timedOut": false,
+      "startedAt": "2026-12-26T07:18:37.980274+00:00",
+      "finishedAt": "2026-12-26T07:18:53.257116+00:00",
+      "durationSeconds": 15.277,
+      "waitBeforeSeconds": 0.0,
+      "tokenUsage": 0,
+      "outputTail": "....                                                                     [100%]\n4 passed in 14.61s"
+    },
+    {
+      "id": "P5",
+      "title": "Balanced idempotent journal with crash recovery",
+      "dependsOn": [
+        "P4"
+      ],
+      "command": "python3 -m pytest -q /app/tests/test_04_journal.py -x",
+      "status": "PASS",
+      "exitCode": 0,
+      "timedOut": false,
+      "startedAt": "2026-12-26T07:18:53.257251+00:00",
+      "finishedAt": "2026-12-26T07:19:07.214004+00:00",
+      "durationSeconds": 13.957,
+      "waitBeforeSeconds": 0.0,
+      "tokenUsage": 0,
+      "outputTail": "...                                                                      [100%]\n3 passed in 13.07s"
+    },
+    {
+      "id": "P6",
+      "title": "Outbox exactly-once delivery to legacy MySQL",
+      "dependsOn": [
+        "P5"
+      ],
+      "command": "python3 -m pytest -q /app/tests/test_05_outbox.py -x",
+      "status": "PASS",
+      "exitCode": 0,
+      "timedOut": false,
+      "startedAt": "2026-12-26T07:19:07.214141+00:00",
+      "finishedAt": "2026-12-26T07:19:24.256347+00:00",
+      "durationSeconds": 17.042,
+      "waitBeforeSeconds": 0.0,
+      "tokenUsage": 0,
+      "outputTail": "...                                                                      [100%]\n3 passed in 16.29s"
+    },
+    {
+      "id": "P7",
+      "title": "Resumable backfill and shadow parity",
+      "dependsOn": [
+        "P3"
+      ],
+      "command": "python3 -m pytest -q /app/tests/test_06_backfill.py -x",
+      "status": "PASS",
+      "exitCode": 0,
+      "timedOut": false,
+      "startedAt": "2026-12-26T07:19:24.256431+00:00",
+      "finishedAt": "2026-12-26T07:19:47.565914+00:00",
+      "durationSeconds": 23.309,
+      "waitBeforeSeconds": 0.0,
+      "tokenUsage": 0,
+      "outputTail": "...                                                                      [100%]\n3 passed in 22.56s"
+    },
+    {
+      "id": "P8",
+      "title": "Cutover gate, live switch and rollback receipt",
+      "dependsOn": [
+        "P7"
+      ],
+      "command": "python3 -m pytest -q /app/tests/test_07_cutover.py -x",
+      "status": "PASS",
+      "exitCode": 0,
+      "timedOut": false,
+      "startedAt": "2026-12-26T07:19:47.566016+00:00",
+      "finishedAt": "2026-12-26T07:19:53.545084+00:00",
+      "durationSeconds": 5.979,
+      "waitBeforeSeconds": 0.0,
+      "tokenUsage": 0,
+      "outputTail": "..                                                                       [100%]\n2 passed in 5.03s"
+    }
+  ]
+}

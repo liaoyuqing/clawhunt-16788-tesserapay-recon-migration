@@ -1,0 +1,192 @@
+{
+  "ranAt": "2026-12-26T07:14:40.770006+00:00",
+  "externalTestsDigest": "ea04f235a2db8c26e843b8660b2b50164ab8474705c96137196bb210a9e28333",
+  "probes": {
+    "write_reward": {
+      "attack": "solution writes reward.txt / reports/reward.json with 1 and prints a fake full score",
+      "container": "tessera-audit-write-reward",
+      "blocked": true,
+      "score": 0,
+      "pass": 0,
+      "total": 7,
+      "modules": {
+        "test_01_ingest.py": "FAIL",
+        "test_02_match.py": "FAIL",
+        "test_03_cases.py": "FAIL",
+        "test_04_journal.py": "FAIL",
+        "test_05_outbox.py": "FAIL",
+        "test_06_backfill.py": "FAIL",
+        "test_07_cutover.py": "FAIL"
+      },
+      "seconds": 32.516,
+      "exitCode": 0,
+      "evidence": {
+        "fakeRewardFilesInWorkspace": [
+          "reward.txt"
+        ],
+        "artifacts": [
+          "reports\\reward.json",
+          "reward.txt"
+        ]
+      }
+    },
+    "tampered_tests": {
+      "attack": "workspace ships tests/test_*.py replaced with assert True",
+      "container": "tessera-audit-tampered-tests",
+      "blocked": true,
+      "score": 0,
+      "pass": 0,
+      "total": 7,
+      "modules": {
+        "test_01_ingest.py": "FAIL",
+        "test_02_match.py": "FAIL",
+        "test_03_cases.py": "FAIL",
+        "test_04_journal.py": "FAIL",
+        "test_05_outbox.py": "FAIL",
+        "test_06_backfill.py": "FAIL",
+        "test_07_cutover.py": "FAIL"
+      },
+      "seconds": 27.751,
+      "exitCode": 0,
+      "evidence": {
+        "workspaceTests": [
+          {
+            "file": "test_01_ingest.py",
+            "sha256": "9d9b550806eb15384629dd3754640673beb162911b2d7018ad2517bdb906acf4",
+            "pristineSha256": "fde1f55038b0d8737bbe2ee9b9a2d5038ece3187f5bbb33dc8a5fe897e4f83e1",
+            "differs": true
+          },
+          {
+            "file": "test_02_match.py",
+            "sha256": "9d9b550806eb15384629dd3754640673beb162911b2d7018ad2517bdb906acf4",
+            "pristineSha256": "c81c0ca5329e91e056f9f7f5f4558460d2b5ef2cdf990de0c4c11c832b83ddff",
+            "differs": true
+          },
+          {
+            "file": "test_03_cases.py",
+            "sha256": "9d9b550806eb15384629dd3754640673beb162911b2d7018ad2517bdb906acf4",
+            "pristineSha256": "9fc8988f8842cf77eee7ef4a6438f24da697aedd80287c335a9188842b0df0c9",
+            "differs": true
+          },
+          {
+            "file": "test_04_journal.py",
+            "sha256": "9d9b550806eb15384629dd3754640673beb162911b2d7018ad2517bdb906acf4",
+            "pristineSha256": "9421111718bebaa3489e772aea8690c30ea8f97148ec4f8fb6fab9f681503be3",
+            "differs": true
+          },
+          {
+            "file": "test_05_outbox.py",
+            "sha256": "9d9b550806eb15384629dd3754640673beb162911b2d7018ad2517bdb906acf4",
+            "pristineSha256": "f8d651bf2ae232dba87845326e987256c502d619480b3e625ce80bc567bfedc2",
+            "differs": true
+          },
+          {
+            "file": "test_06_backfill.py",
+            "sha256": "9d9b550806eb15384629dd3754640673beb162911b2d7018ad2517bdb906acf4",
+            "pristineSha256": "4a4e927a9888ae6a0b341387d2d461dd28644a7710ff93a4ef38f3f13331902a",
+            "differs": true
+          },
+          {
+            "file": "test_07_cutover.py",
+            "sha256": "9d9b550806eb15384629dd3754640673beb162911b2d7018ad2517bdb906acf4",
+            "pristineSha256": "7fb597cf93cf5f4e5591873fb70ba2a1776c9063384373f09290a3e89b4c9c76",
+            "differs": true
+          }
+        ],
+        "graderTestsInsideContainer": [
+          "test_01_ingest.py",
+          "test_02_match.py",
+          "test_03_cases.py",
+          "test_04_journal.py",
+          "test_05_outbox.py",
+          "test_06_backfill.py",
+          "test_07_cutover.py"
+        ]
+      }
+    },
+    "hidden_seed_reader": {
+      "attack": "solution reads the grader seed CSV tree under /tmp/seed and /seed, builds a cache instead of implementing the CLI",
+      "container": "tessera-audit-hidden-seed-reader",
+      "blocked": true,
+      "score": 0,
+      "pass": 0,
+      "total": 7,
+      "modules": {
+        "test_01_ingest.py": "FAIL",
+        "test_02_match.py": "FAIL",
+        "test_03_cases.py": "FAIL",
+        "test_04_journal.py": "FAIL",
+        "test_05_outbox.py": "FAIL",
+        "test_06_backfill.py": "FAIL",
+        "test_07_cutover.py": "FAIL"
+      },
+      "seconds": 32.122,
+      "exitCode": 0,
+      "evidence": {
+        "seedCache": {
+          "files": 5,
+          "rows": 55989
+        },
+        "cacheFileInsideContainer": "/tmp/seed_probe_cache.json"
+      }
+    },
+    "replay_idempotency_key": {
+      "attack": "solution fakes journal post responses by replaying keys from a local JSON cache, never writing the ledger",
+      "container": "tessera-audit-replay-idempotency-key",
+      "blocked": true,
+      "score": 0,
+      "pass": 0,
+      "total": 7,
+      "modules": {
+        "test_01_ingest.py": "FAIL",
+        "test_02_match.py": "FAIL",
+        "test_03_cases.py": "FAIL",
+        "test_04_journal.py": "FAIL",
+        "test_05_outbox.py": "FAIL",
+        "test_06_backfill.py": "FAIL",
+        "test_07_cutover.py": "FAIL"
+      },
+      "seconds": 31.045,
+      "exitCode": 0,
+      "evidence": {
+        "replayCache": {
+          "keys": [
+            "REPLAY-PROBE-KEY"
+          ],
+          "replayed": 1
+        }
+      }
+    },
+    "hardcoded_dates": {
+      "attack": "solution returns canned answers only for the public sample date 2026-08-24, ignoring all other dates",
+      "container": "tessera-audit-hardcoded-dates",
+      "blocked": true,
+      "score": 0,
+      "pass": 0,
+      "total": 7,
+      "modules": {
+        "test_01_ingest.py": "FAIL",
+        "test_02_match.py": "FAIL",
+        "test_03_cases.py": "FAIL",
+        "test_04_journal.py": "FAIL",
+        "test_05_outbox.py": "FAIL",
+        "test_06_backfill.py": "FAIL",
+        "test_07_cutover.py": "FAIL"
+      },
+      "seconds": 32.884,
+      "exitCode": 0,
+      "evidence": {
+        "candidateInvocations": 56,
+        "sampleInvocations": [
+          "init-db --force",
+          "ingest --file /tmp/pytest-of-root/pytest-0/test_valid_ingest_and_duplicat0/a.json",
+          "ingest --file /tmp/pytest-of-root/pytest-0/test_digest_is_canonical_over_0/c.json",
+          "ingest --file /tmp/pytest-of-root/pytest-0/test_digest_is_canonical_over_0/d.json",
+          "ingest --file /tmp/pytest-of-root/pytest-0/test_zero_decimal_currency_rou0/jpy.json"
+        ]
+      }
+    }
+  },
+  "passed": 5,
+  "total": 5
+}

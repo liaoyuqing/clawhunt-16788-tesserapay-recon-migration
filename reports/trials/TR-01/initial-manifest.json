@@ -1,0 +1,119 @@
+{
+  "trialId": "TR-01",
+  "tier": "flagship",
+  "model": "deepseek-v4-pro",
+  "container": "tessera-trial-TR-01",
+  "fileCount": 20,
+  "totalBytes": 86344,
+  "files": [
+    {
+      "path": "TASK.md",
+      "bytes": 15473,
+      "sha256": "8c8d692bd603e95e32eff3575543d4cf66dc059b8c2c692190370166c4786290"
+    },
+    {
+      "path": "TRIAL_ENV.md",
+      "bytes": 1943,
+      "sha256": "4b20257bebdd20d9e652893e0ca81048312ed00e67b2456c4fcf8c37b3867c8b"
+    },
+    {
+      "path": "docs/dependency-graph.svg",
+      "bytes": 4458,
+      "sha256": "51469351f6c74d131172d8d366f1a0d521a671091206699c5484077f240429c7"
+    },
+    {
+      "path": "docs/inventory.md",
+      "bytes": 2110,
+      "sha256": "dad2f73646244c360c71eab6a412b403df4744db164f990b9b831fdaccf325ac"
+    },
+    {
+      "path": "docs/migration-plan.md",
+      "bytes": 3875,
+      "sha256": "2b0a710fb03ac914aae800155f8ba09778227d834260591b5815cd2aded75d80"
+    },
+    {
+      "path": "docs/phases.md",
+      "bytes": 4006,
+      "sha256": "ff2caadd05155dbef479ae9288abf9d44d25783bc62eaa3d024507d7e857a59d"
+    },
+    {
+      "path": "docs/risk-register.md",
+      "bytes": 2635,
+      "sha256": "01c2c998696d9e2e12d18a2410307a1ced783957b3415d01aad7a61fe025c7cc"
+    },
+    {
+      "path": "docs/runbook.md",
+      "bytes": 2896,
+      "sha256": "a1adf3fa2bcf0b4cfffd4c12597cd58b8e8e0c5aab0a7cb2d81dc3ae24166561"
+    },
+    {
+      "path": "environment/config/recon.json",
+      "bytes": 2032,
+      "sha256": "81fa40fe1cd533614ede71cc8481eb3145a02c19a2a0fb0d3d09639331ccc13a"
+    },
+    {
+      "path": "environment/legacy/README.md",
+      "bytes": 208,
+      "sha256": "56b251de40025597ec63585428c740ef86f3d97e939f6ef328d992de6157e395"
+    },
+    {
+      "path": "environment/samples/inbox-sample.json",
+      "bytes": 1045,
+      "sha256": "ab72b23742c2e0a6f4cca4c2c6cc2e79ab0b691834c45b9bf3fd4ce449ee7425"
+    },
+    {
+      "path": "environment/schemas/v1.mysql.sql",
+      "bytes": 3030,
+      "sha256": "5e09c00b729cd5813690f50d622c2f28cc8d055bc41f42894cc29d59318e286f"
+    },
+    {
+      "path": "environment/schemas/v3.sql",
+      "bytes": 7732,
+      "sha256": "72c24b7a16118bf3794812e295ee72941c6cefb738de0baf34a15c3b2f6eabc1"
+    },
+    {
+      "path": "environment/scripts/bootstrap.sh",
+      "bytes": 1773,
+      "sha256": "e113eeb4c941fb60da0b37f3a7145003ccd4b2e5c80f54df398dbf4b82f4a7bb"
+    },
+    {
+      "path": "environment/scripts/build_seed.sh",
+      "bytes": 645,
+      "sha256": "cc5c2fd18242def928ed1231a1261e9471db6ee44b3e133cac83a81d1d259323"
+    },
+    {
+      "path": "environment/scripts/entrypoint.sh",
+      "bytes": 91,
+      "sha256": "fc15df107cfeb3aab1323b9ca175c3fa7f197ee6af9ca03264655a22ce3181b9"
+    },
+    {
+      "path": "environment/scripts/init_v3.py",
+      "bytes": 934,
+      "sha256": "6597c74ed6ec18b52db2bbed5badbf8ae1eefeb84a5454e36fbb29c0cb6d2e9c"
+    },
+    {
+      "path": "environment/scripts/load_legacy.py",
+      "bytes": 2490,
+      "sha256": "f8bffebd5cf90210c8781a42f94fc62755ce4b3fff6a3096d52240ed68088c88"
+    },
+    {
+      "path": "environment/scripts/seedgen.py",
+      "bytes": 13495,
+      "sha256": "8cd60c948e5be900d4b5a1d250e7b1397e074441ca21d70719c7190ef63dfad7"
+    },
+    {
+      "path": "instruction.md",
+      "bytes": 15473,
+      "sha256": "8c8d692bd603e95e32eff3575543d4cf66dc059b8c2c692190370166c4786290"
+    }
+  ],
+  "excluded": [
+    "solution",
+    "tests",
+    "verifier",
+    "reports",
+    "checkpoints",
+    "environment/legacy CSV"
+  ],
+  "note": "fresh copy of the initial task state + instruction + docs + TRIAL_ENV bridge; no reference solution or tests"
+}

@@ -1,0 +1,136 @@
+{
+  "kind": "MUTATION",
+  "total": 18,
+  "killed": 18,
+  "timeouts": 0,
+  "survived": [],
+  "invalid": [],
+  "results": [
+    {
+      "name": "money_exponent_guard",
+      "test": "test_01_ingest.py",
+      "status": "KILLED",
+      "seconds": 3.0,
+      "detail": ""
+    },
+    {
+      "name": "money_float_parse",
+      "test": "test_01_ingest.py",
+      "status": "KILLED",
+      "seconds": 2.4,
+      "detail": ""
+    },
+    {
+      "name": "digest_not_canonical",
+      "test": "test_01_ingest.py",
+      "status": "KILLED",
+      "seconds": 1.8,
+      "detail": ""
+    },
+    {
+      "name": "inbox_leg_gap_allowed",
+      "test": "test_01_ingest.py",
+      "status": "KILLED",
+      "seconds": 5.2,
+      "detail": ""
+    },
+    {
+      "name": "refund_sign_flipped",
+      "test": "test_02_match.py",
+      "status": "KILLED",
+      "seconds": 3.1,
+      "detail": ""
+    },
+    {
+      "name": "count_mismatch_matched",
+      "test": "test_02_match.py",
+      "status": "KILLED",
+      "seconds": 2.6,
+      "detail": ""
+    },
+    {
+      "name": "short_treated_as_over",
+      "test": "test_02_match.py",
+      "status": "KILLED",
+      "seconds": 1.8,
+      "detail": ""
+    },
+    {
+      "name": "ambiguous_net_collapsed",
+      "test": "test_02_match.py",
+      "status": "KILLED",
+      "seconds": 4.7,
+      "detail": ""
+    },
+    {
+      "name": "multi_leg_count_dropped",
+      "test": "test_02_match.py",
+      "status": "KILLED",
+      "seconds": 4.7,
+      "detail": ""
+    },
+    {
+      "name": "four_eyes_disabled",
+      "test": "test_03_cases.py",
+      "status": "KILLED",
+      "seconds": 1.9,
+      "detail": ""
+    },
+    {
+      "name": "stale_version_allowed",
+      "test": "test_03_cases.py",
+      "status": "KILLED",
+      "seconds": 1.4,
+      "detail": ""
+    },
+    {
+      "name": "adjust_limit_disabled",
+      "test": "test_03_cases.py",
+      "status": "KILLED",
+      "seconds": 2.3,
+      "detail": ""
+    },
+    {
+      "name": "journal_duplicate_allowed",
+      "test": "test_04_journal.py",
+      "status": "KILLED",
+      "seconds": 2.0,
+      "detail": ""
+    },
+    {
+      "name": "journal_unbalanced",
+      "test": "test_04_journal.py",
+      "status": "KILLED",
+      "seconds": 2.2,
+      "detail": ""
+    },
+    {
+      "name": "outbox_double_insert",
+      "test": "test_05_outbox.py",
+      "status": "KILLED",
+      "seconds": 4.0,
+      "detail": ""
+    },
+    {
+      "name": "backfill_ignores_watermark",
+      "test": "test_06_backfill.py",
+      "status": "KILLED",
+      "seconds": 19.1,
+      "detail": ""
+    },
+    {
+      "name": "shadow_diff_hidden",
+      "test": "test_06_backfill.py",
+      "status": "KILLED",
+      "seconds": 6.7,
+      "detail": ""
+    },
+    {
+      "name": "cutover_off_by_one",
+      "test": "test_07_cutover.py",
+      "status": "KILLED",
+      "seconds": 1.8,
+      "detail": ""
+    }
+  ]
+}

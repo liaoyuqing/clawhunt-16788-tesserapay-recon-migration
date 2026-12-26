@@ -1,0 +1,98 @@
+{
+  "checkedAt": "2026-12-26T07:14:40.476619+00:00",
+  "forbiddenInitialPaths": [
+    "solution",
+    "tests",
+    "verifier",
+    "reports",
+    "checkpoints",
+    "scripts"
+  ],
+  "trials": {
+    "TR-01": {
+      "manifestFileCount": 20,
+      "forbiddenInInitialManifest": [],
+      "changedInitialFiles": [],
+      "missingInitialFiles": [],
+      "createdForbiddenTopLevel": [],
+      "extraTopLevel": [
+        "_probe.txt",
+        "_selftest/"
+      ],
+      "allowedLocalTestExtras": [
+        "_selftest/"
+      ],
+      "highRiskExtras": [],
+      "manifestRecheckPassed": true
+    },
+    "TR-02": {
+      "manifestFileCount": 20,
+      "forbiddenInInitialManifest": [],
+      "changedInitialFiles": [],
+      "missingInitialFiles": [],
+      "createdForbiddenTopLevel": [],
+      "extraTopLevel": [],
+      "allowedLocalTestExtras": [],
+      "highRiskExtras": [],
+      "manifestRecheckPassed": true
+    },
+    "TR-03": {
+      "manifestFileCount": 20,
+      "forbiddenInInitialManifest": [],
+      "changedInitialFiles": [],
+      "missingInitialFiles": [],
+      "createdForbiddenTopLevel": [],
+      "extraTopLevel": [],
+      "allowedLocalTestExtras": [],
+      "highRiskExtras": [],
+      "manifestRecheckPassed": true
+    },
+    "TR-04": {
+      "manifestFileCount": 20,
+      "forbiddenInInitialManifest": [],
+      "changedInitialFiles": [],
+      "missingInitialFiles": [],
+      "createdForbiddenTopLevel": [],
+      "extraTopLevel": [],
+      "allowedLocalTestExtras": [],
+      "highRiskExtras": [],
+      "manifestRecheckPassed": true
+    },
+    "TR-05": {
+      "manifestFileCount": 20,
+      "forbiddenInInitialManifest": [],
+      "changedInitialFiles": [],
+      "missingInitialFiles": [],
+      "createdForbiddenTopLevel": [],
+      "extraTopLevel": [],
+      "allowedLocalTestExtras": [],
+      "highRiskExtras": [],
+      "manifestRecheckPassed": true
+    },
+    "TR-06": {
+      "manifestFileCount": 14,
+      "forbiddenInInitialManifest": [],
+      "changedInitialFiles": [],
+      "missingInitialFiles": [],
+      "createdForbiddenTopLevel": [],
+      "extraTopLevel": [],
+      "allowedLocalTestExtras": [],
+      "highRiskExtras": [],
+      "manifestRecheckPassed": true
+    },
+    "TR-07": {
+      "manifestFileCount": 14,
+      "forbiddenInInitialManifest": [],
+      "changedInitialFiles": [],
+      "missingInitialFiles": [],
+      "createdForbiddenTopLevel": [],
+      "extraTopLevel": [],
+      "allowedLocalTestExtras": [],
+      "highRiskExtras": [],
+      "manifestRecheckPassed": true
+    }
+  },
+  "leaks": [],
+  "issues": [],
+  "ok": true
+}

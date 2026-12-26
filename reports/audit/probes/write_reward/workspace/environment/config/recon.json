@@ -1,0 +1,118 @@
+{
+  "version": "3.0",
+  "timezone": "+08:00",
+  "businessCalendar": {
+    "startDate": "2026-08-03",
+    "endDate": "2026-10-31",
+    "holidays": [
+      "2026-09-25",
+      "2026-10-01",
+      "2026-10-02",
+      "2026-10-03"
+    ]
+  },
+  "channels": [
+    "ALIPAY",
+    "WECHATPAY",
+    "UNIONPAY",
+    "VISA",
+    "MASTERCARD",
+    "JCB",
+    "AMEX",
+    "PAYPAL",
+    "STRIPE",
+    "KLARNA",
+    "GRABPAY",
+    "GCASH"
+  ],
+  "currencies": [
+    {
+      "code": "CNY",
+      "minorExponent": 2
+    },
+    {
+      "code": "USD",
+      "minorExponent": 2
+    },
+    {
+      "code": "EUR",
+      "minorExponent": 2
+    },
+    {
+      "code": "JPY",
+      "minorExponent": 0
+    },
+    {
+      "code": "KRW",
+      "minorExponent": 0
+    }
+  ],
+  "cutoff": {
+    "default": "23:30",
+    "byChannel": {
+      "ALIPAY": "23:00",
+      "WECHATPAY": "23:30",
+      "UNIONPAY": "22:30",
+      "VISA": "23:30",
+      "MASTERCARD": "23:30",
+      "JCB": "22:00",
+      "AMEX": "23:30",
+      "PAYPAL": "23:30",
+      "STRIPE": "23:30",
+      "KLARNA": "22:30",
+      "GRABPAY": "23:00",
+      "GCASH": "23:00"
+    }
+  },
+  "feeBps": {
+    "ALIPAY": 60,
+    "WECHATPAY": 60,
+    "UNIONPAY": 55,
+    "VISA": 150,
+    "MASTERCARD": 155,
+    "JCB": 160,
+    "AMEX": 190,
+    "PAYPAL": 240,
+    "STRIPE": 260,
+    "KLARNA": 290,
+    "GRABPAY": 210,
+    "GCASH": 220
+  },
+  "settlement": {
+    "batchAccount": "ACQ-SETTLE",
+    "feeAccount": "FEE-EXPENSE",
+    "receivableAccount": "MERCHANT-RECEIVABLE",
+    "rounding": "half-up"
+  },
+  "shadow": {
+    "minConsecutiveCleanDays": 14,
+    "countDiff": 0,
+    "amountDiffMinor": 0,
+    "channels": [
+      "ALIPAY",
+      "WECHATPAY",
+      "UNIONPAY"
+    ]
+  },
+  "cutover": {
+    "order": [
+      "ALIPAY",
+      "WECHATPAY",
+      "UNIONPAY",
+      "VISA",
+      "MASTERCARD",
+      "JCB",
+      "AMEX",
+      "PAYPAL",
+      "STRIPE",
+      "KLARNA",
+      "GRABPAY",
+      "GCASH"
+    ],
+    "maxBackfillDays": 90
+  },
+  "limits": {
+    "maxLegs": 4,
+    "maxAdjustmentMinor": 5000000
+  }
+}

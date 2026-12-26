@@ -1,0 +1,19 @@
+{
+  "gradedAt": "2026-12-26T06:55:37.806900+00:00",
+  "container": "tessera-trial-TR-01",
+  "seconds": 78.932,
+  "exitCode": 0,
+  "pass": 6,
+  "total": 7,
+  "modules": {
+    "test_01_ingest.py": "PASS",
+    "test_02_match.py": "PASS",
+    "test_03_cases.py": "PASS",
+    "test_04_journal.py": "PASS",
+    "test_05_outbox.py": "PASS",
+    "test_06_backfill.py": "FAIL",
+    "test_07_cutover.py": "PASS"
+  },
+  "externalTestsDigest": "ea04f235a2db8c26e843b8660b2b50164ab8474705c96137196bb210a9e28333",
+  "testsUsed": "/tmp/grader/tests (copied from repo after rollout)"
+}

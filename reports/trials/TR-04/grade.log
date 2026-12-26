@@ -1,0 +1,13 @@
+exit=0 seconds=71.468
+--- stdout ---
+TRIAL GRADE test_01_ingest.py PASS
+TRIAL GRADE test_02_match.py PASS
+TRIAL GRADE test_03_cases.py PASS
+TRIAL GRADE test_04_journal.py PASS
+TRIAL GRADE test_05_outbox.py PASS
+TRIAL GRADE test_06_backfill.py PASS
+TRIAL GRADE test_07_cutover.py PASS
+TRIAL GRADE tests=/tmp/grader/tests pass=7/7
+
+--- stderr ---
+
